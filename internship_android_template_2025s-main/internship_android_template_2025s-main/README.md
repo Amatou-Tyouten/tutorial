@@ -1,2 +1,0 @@
-# internship_android_template_2025s
-2025年サマーインターンシップ用テンプレートプロジェクト
