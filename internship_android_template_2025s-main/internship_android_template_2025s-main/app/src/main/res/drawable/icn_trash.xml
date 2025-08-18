@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+  <path
+      android:pathData="M7,4C7.276,4 7.5,3.754 7.5,3.449L7.5,2.462C7.5,1.712 8.054,1.101 8.736,1.101L11.276,1.101C11.951,1.101 12.5,1.706 12.5,2.45L12.5,3.449C12.5,3.754 12.724,4 13,4C13.276,4 13.5,3.754 13.5,3.449L13.5,2.45C13.5,1.099 12.502,-0 11.276,-0L8.736,-0C7.503,-0 6.5,1.104 6.5,2.462L6.5,3.449C6.5,3.754 6.724,4 7,4"
+      android:strokeWidth="0.25"
+      android:fillColor="#FFFFFF"
+      android:strokeColor="#FFFFFF"
+      android:fillType="evenOdd"/>
+  <path
+      android:pathData="M10,13.588C10.276,13.588 10.5,13.364 10.5,13.088L10.5,9.088C10.5,8.812 10.276,8.588 10,8.588C9.724,8.588 9.5,8.812 9.5,9.088L9.5,13.088C9.5,13.364 9.724,13.588 10,13.588"
+      android:strokeWidth="0.25"
+      android:fillColor="#FFFFFF"
+      android:strokeColor="#FFFFFF"
+      android:fillType="evenOdd"/>
+  <path
+      android:pathData="M13,13.588C13.276,13.588 13.5,13.364 13.5,13.088L13.5,9.088C13.5,8.812 13.276,8.588 13,8.588C12.724,8.588 12.5,8.812 12.5,9.088L12.5,13.088C12.5,13.364 12.724,13.588 13,13.588"
+      android:strokeWidth="0.25"
+      android:fillColor="#FFFFFF"
+      android:strokeColor="#FFFFFF"
+      android:fillType="evenOdd"/>
+  <path
+      android:pathData="M7,13.588C7.276,13.588 7.5,13.364 7.5,13.088L7.5,9.088C7.5,8.812 7.276,8.588 7,8.588C6.724,8.588 6.5,8.812 6.5,9.088L6.5,13.088C6.5,13.364 6.724,13.588 7,13.588"
+      android:strokeWidth="0.25"
+      android:fillColor="#FFFFFF"
+      android:strokeColor="#FFFFFF"
+      android:fillType="evenOdd"/>
+  <path
+      android:pathData="M14.705,19.001L5.295,19.001L4.063,4.021L15.938,4.021L14.705,19.001ZM18.028,3L1.973,3C1.712,3 1.5,3.212 1.5,3.472L1.5,3.527C1.5,3.787 1.712,3.999 1.973,3.999L3.057,3.999L4.307,19.18C4.307,19.633 4.719,20 5.227,20L14.774,20C15.281,20 15.693,19.633 15.693,19.18L16.944,3.999L18.028,3.999C18.288,3.999 18.5,3.787 18.5,3.527L18.5,3.472C18.5,3.212 18.288,3 18.028,3L18.028,3Z"
+      android:strokeWidth="0.25"
+      android:fillColor="#FFFFFF"
+      android:strokeColor="#FFFFFF"
+      android:fillType="evenOdd"/>
+</vector>
